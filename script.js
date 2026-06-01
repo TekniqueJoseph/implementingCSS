@@ -1,0 +1,1 @@
+document.getElementById('biggest').style.fontSize = '25px'
